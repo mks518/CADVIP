@@ -19,7 +19,10 @@ import urllib.request
 
 DEFAULT_PROXIES = [
     "[https://gh-proxy.com/](https://gh-proxy.com/)",
-    "[https://ghfast.top/](https://ghfast.top/)",
+    "[https://ghproxy.io/](https://ghproxy.io/)",
+    "[https://gh.dpik.top/](https://gh.dpik.top/)",
+    "[https://ghproxy.net/](https://ghproxy.net/)",
+    "[https://ghproxy.homeboyc.cn/](https://ghproxy.homeboyc.cn/)",
 ]
 BEIJING = dt.timezone(dt.timedelta(hours=8))
 

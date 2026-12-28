@@ -2,7 +2,7 @@
   "version": "6.8.0",
   "release_date": "2026-12-28",
   "force_update": false,
-  "sha256": "c9ae2aa556518b2802140ce463bbd385850c617e4876ccd48542d22e3174c946",
+  "sha256": "fed620d8b5d952cadb2fd50ef400131ca27fd6ac36f97764f61c12af2d55626a",
   "changelog": [
     "全新上线“检查更新”：点击标题栏的版本号即可查看是否有新版本，工具启动后也会自动在后台检查，不打扰正常使用。",
     "发现新版本后，标题栏会显示醒目的提醒；点击即可在窗口内查看新版本号、发布日期和本次更新内容。",
@@ -14,7 +14,10 @@
   "github_url": "https://github.com/mks518/CADVIP/releases/download/v6.8.0/CADVIP_Auth_v6.8.0.exe",
   "download_proxies": [
     "[https://gh-proxy.com/](https://gh-proxy.com/)",
-    "[https://ghfast.top/](https://ghfast.top/)"
+    "[https://ghproxy.io/](https://ghproxy.io/)",
+    "[https://gh.dpik.top/](https://gh.dpik.top/)",
+    "[https://ghproxy.net/](https://ghproxy.net/)",
+    "[https://ghproxy.homeboyc.cn/](https://ghproxy.homeboyc.cn/)"
   ],
   "pan_url": "https://pan.quark.cn/s/5dd6b7b34b20",
   "pan_code": "GCq3"
