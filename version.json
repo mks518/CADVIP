@@ -1,0 +1,16 @@
+{
+  "version": "6.7.9",
+  "release_date": "2026-12-28",
+  "force_update": false,
+  "sha256": "",
+  "changelog": [
+    "初始化自动更新清单"
+  ],
+  "github_url": "",
+  "download_proxies": [
+    "[https://gh-proxy.com/](https://gh-proxy.com/)",
+    "[https://ghfast.top/](https://ghfast.top/)"
+  ],
+  "pan_url": "",
+  "pan_code": ""
+}
