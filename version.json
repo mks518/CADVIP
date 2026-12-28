@@ -2,11 +2,15 @@
   "version": "6.7.9",
   "release_date": "2026-12-28",
   "force_update": false,
-  "sha256": "",
+  "sha256": "1dd0c18a7d38cda0ff34dc4c0f53b06fc4061b21861ca468171398d1235a47a1",
   "changelog": [
-    "初始化自动更新清单"
+    "支持版本胶囊手动检查更新与启动后台静默检查",
+    "新增新版本动态胶囊及窗内更新详情卡片，适配浅色和深色主题",
+    "支持多线路读取更新清单、网盘备用下载和 SHA-256 完整性校验",
+    "修复右键批量修改标注在含批注图纸上的卡死崩溃",
+    "打通标注属性修改、移动、复制与粘贴完整闭环"
   ],
-  "github_url": "",
+  "github_url": "https://github.com/mks518/CADVIP/releases/download/v6.7.9/CADVIP_Auth_v6.7.9.exe",
   "download_proxies": [
     "[https://gh-proxy.com/](https://gh-proxy.com/)",
     "[https://ghfast.top/](https://ghfast.top/)"
