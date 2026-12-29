@@ -1,17 +1,15 @@
 {
-  "version": "6.8.0",
-  "release_date": "2026-12-28",
+  "version": "6.8.4",
+  "release_date": "2026-12-29",
   "force_update": false,
-  "sha256": "fed620d8b5d952cadb2fd50ef400131ca27fd6ac36f97764f61c12af2d55626a",
+  "sha256": "0daaacff27fbcea129a7d68e1db22b6c7a27d56596c689578d118c4f8913284d",
   "changelog": [
-    "全新上线“检查更新”：点击标题栏的版本号即可查看是否有新版本，工具启动后也会自动在后台检查，不打扰正常使用。",
-    "发现新版本后，标题栏会显示醒目的提醒；点击即可在窗口内查看新版本号、发布日期和本次更新内容。",
-    "支持一键下载新版本安装包：实时显示下载进度，下载完成后自动确认文件完整，网络不稳时可直接重试。",
-    "新增网盘备用下载：一键复制提取码并打开备用下载页面，主下载线路不可用时也能顺利获取新版本。",
-    "全面打磨更新界面：更新内容较长时可流畅滚动阅读；下载完成后清晰显示文件名和保存位置，并可一键打开所在文件夹。浅色和深色外观、按钮与状态提示均更加清晰统一。",
-    "下载完成后，标题栏会明确提示“已下载”并显示新版本号，与当前正在使用的版本区分开，避免误解为已经自动安装。"
+    "新增「试用」一键领取 15 天免费试用授权（支持主界面功能与 PDF 转 CAD，无需授权码即可试用）。",
+    "安装包内嵌内核与组件全部改为 AES-256-CBC 加密存储，安装时再在内存与临时目录安全解包，落盘哈希严格校验。",
+    "检查更新升级为 ECDSA P-256 分离数字签名验签：版本清单与下载安装包双重校验签名，任一加速镜像被篡改会自动切换下一线路。",
+    "强化内核授权绑定与离线防篡改：试用时钟高水位多重锚点校验，抵御改时间、复制缓存与跨机复制。"
   ],
-  "github_url": "https://github.com/mks518/CADVIP/releases/download/v6.8.0/CADVIP_Auth_v6.8.0.exe",
+  "github_url": "https://github.com/mks518/CADVIP/releases/download/v6.8.4/CADVIP_Auth_v6.8.4.exe",
   "download_proxies": [
     "[https://gh-proxy.com/](https://gh-proxy.com/)",
     "[https://ghproxy.io/](https://ghproxy.io/)",
@@ -22,5 +20,6 @@
   "pan_url": "https://pan.quark.cn/s/5dd6b7b34b20",
   "pan_code": "GCq3",
   "trial_ep": "X3H16mLrA2b/SBMewBKEAzzBMjvHLr8SWsOVafBJUwVFbOD2",
-  "trial_cert_sha256": "A8196B512F3FC86C24B6E8183C26488F1D87BD0BACF640982C313E02A0FC16F9"
+  "trial_cert_sha256": "A8196B512F3FC86C24B6E8183C26488F1D87BD0BACF640982C313E02A0FC16F9",
+  "signature": "76c40d344a93c7f6ad7539f9f4b6a5c5bf61dce6db5f29cd79ab110fa1ad445976222146e33efd2700e7d9c0f69d52562d5b7fac33f5ac21e7018ad1116dfa0a"
 }
