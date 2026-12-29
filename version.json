@@ -1,15 +1,16 @@
 {
-  "version": "6.8.4",
+  "version": "6.8.5",
   "release_date": "2026-12-29",
   "force_update": false,
-  "sha256": "1faae0498022d31a941ebca9121534445162b4bf86c0c708f71de0ed8456e763",
+  "sha256": "fa1d29adc0239d73e060af214023cdc6c4ab98acf83a436fc3645e1c722b1d71",
   "changelog": [
-    "新增「试用」一键领取 15 天免费试用授权（支持主界面功能与 PDF 转 CAD，无需授权码即可试用）。",
-    "安装包内嵌内核与组件全部改为 AES-256-CBC 加密存储，安装时再在内存与临时目录安全解包，落盘哈希严格校验。",
-    "检查更新升级为 ECDSA P-256 分离数字签名验签：版本清单与下载安装包双重校验签名，任一加速镜像被篡改会自动切换下一线路。",
-    "强化内核授权绑定与离线防篡改：试用时钟高水位多重锚点校验，抵御改时间、复制缓存与跨机复制。"
+    "赞助支持改为远程动态配置：爱发电外链 + 微信扫一扫 + 闲鱼商品码，客户端实时生成矢量二维码（离线自动读缓存，安装包内零硬编码赞助链接或二维码矩阵）。",
+    "修复机器码点击复制偶发提示 0x800401D0 剪贴板占用报错的问题（改用 Win32 原生剪贴板带重试写入）。",
+    "顶部「授权状态」胶囊宽度固定与左右一致、内部圆点和文字居中，长文案不截断。",
+    "右上角更新提示胶囊文案改为「↑ 发现新版本 X.Y.Z」，顶部版本号更新为 v6.8.5。",
+    "继承 v6.8.4：15 天联网签发免费试用（一并解锁 PDF 转 CAD）、安装包四载荷 AES-256-CBC 全加密、更新包 ECDSA 分离数字签名防镜像篡改。"
   ],
-  "github_url": "https://github.com/mks518/CADVIP/releases/download/v6.8.4/CADVIP_Auth_v6.8.4.exe",
+  "github_url": "https://github.com/mks518/CADVIP/releases/download/v6.8.5/CADVIP_Auth_v6.8.5.exe",
   "download_proxies": [
     "[https://gh-proxy.com/](https://gh-proxy.com/)",
     "[https://ghproxy.io/](https://ghproxy.io/)",
@@ -24,5 +25,5 @@
   "sponsor_afdian_url": "https://afdian.com/a/CAD666666",
   "sponsor_wechat_qr": "https://u.wechat.com/ML--OYnKjIm7pzBvi9rOR4M?s=3",
   "sponsor_xianyu_qr": "https://pages.goofish.com/sharexy?loadingVisible=false&bft=item&bfs=idlepc.item&spm=a21ybx.item.0.0&bfp=%7B%22id%22%3A1113388016198%7D",
-  "signature": "ab2a9bae4dd7d2092f774b0165c31c414cc7a28b7904cf4fb8be4fea4f307d4015fc4e6dff19374a41797731a6000886a5583889d2e664035ab5ff0eef9878c1"
+  "signature": "b1182019f5cef24bb73414a86cb96ba35a8a561e95c3fb5b02fd1d81721fed8d03f165f8dc06f49b0bbf0830cdde81ed3305e42d6e6f759bc7f992a3266ff479"
 }
