@@ -2,7 +2,7 @@
   "version": "6.8.4",
   "release_date": "2026-12-29",
   "force_update": false,
-  "sha256": "0daaacff27fbcea129a7d68e1db22b6c7a27d56596c689578d118c4f8913284d",
+  "sha256": "1faae0498022d31a941ebca9121534445162b4bf86c0c708f71de0ed8456e763",
   "changelog": [
     "新增「试用」一键领取 15 天免费试用授权（支持主界面功能与 PDF 转 CAD，无需授权码即可试用）。",
     "安装包内嵌内核与组件全部改为 AES-256-CBC 加密存储，安装时再在内存与临时目录安全解包，落盘哈希严格校验。",
@@ -24,5 +24,5 @@
   "sponsor_afdian_url": "https://afdian.com/a/CAD666666",
   "sponsor_wechat_qr": "https://u.wechat.com/ML--OYnKjIm7pzBvi9rOR4M?s=3",
   "sponsor_xianyu_qr": "https://pages.goofish.com/sharexy?loadingVisible=false&bft=item&bfs=idlepc.item&spm=a21ybx.item.0.0&bfp=%7B%22id%22%3A1113388016198%7D",
-  "signature": "76c40d344a93c7f6ad7539f9f4b6a5c5bf61dce6db5f29cd79ab110fa1ad445976222146e33efd2700e7d9c0f69d52562d5b7fac33f5ac21e7018ad1116dfa0a"
+  "signature": "ab2a9bae4dd7d2092f774b0165c31c414cc7a28b7904cf4fb8be4fea4f307d4015fc4e6dff19374a41797731a6000886a5583889d2e664035ab5ff0eef9878c1"
 }
