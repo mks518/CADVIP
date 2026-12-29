@@ -143,10 +143,13 @@ def main():
         print("changed=false\nversion={}\nskipped=older-release".format(version))
         return
 
-    # 这三个字段归维护者所有，自动工作流永不覆盖。
+    # 这四个字段归维护者所有，自动工作流永不覆盖。
     pan_url = existing.get("pan_url", "")
     pan_code = existing.get("pan_code", "")
     proxies = existing.get("download_proxies", DEFAULT_PROXIES)
+    sponsor_links = existing.get("sponsor_links", [])
+    trial_ep = existing.get("trial_ep")
+    trial_cert_sha256 = existing.get("trial_cert_sha256")
 
     checksum = os.environ.get("UPDATE_ASSET_SHA256", "").strip().lower()
     if not checksum:
@@ -169,7 +172,18 @@ def main():
         "download_proxies": proxies,
         "pan_url": pan_url,
         "pan_code": pan_code,
+        "sponsor_links": sponsor_links,
     })
+    for trial_key, trial_val in (("trial_ep", trial_ep), ("trial_cert_sha256", trial_cert_sha256)):
+        if isinstance(trial_val, str) and trial_val:
+            manifest[trial_key] = trial_val
+    if existing.get("version") != version or existing.get("sha256") != checksum:
+        # 版本或包哈希变化时丢弃旧签名；新签名由后续签名步骤生成并写入 signature 键。
+        manifest.pop("signature", None)
+    else:
+        prev_sig = existing.get("signature")
+        if isinstance(prev_sig, str) and prev_sig:
+            manifest["signature"] = prev_sig
     serialized = json.dumps(manifest, ensure_ascii=False, indent=2) + "\n"
     old_text = manifest_path.read_text(encoding="utf-8")
     changed = serialized != old_text
