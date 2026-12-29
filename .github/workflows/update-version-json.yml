@@ -36,7 +36,7 @@ jobs:
         run: |
           cp version.json /tmp/version.before.json
           python3 .github/scripts/update_version_json.py
-          # 显式增量保留维护者字段 sponsor_links / trial_ep / trial_cert_sha256（脚本内同样保留，双保险防覆盖）。
+          # 显式增量保留维护者字段 sponsor_afdian_url / sponsor_wechat_qr / sponsor_xianyu_qr / trial_ep / trial_cert_sha256（脚本内同样保留，双保险防覆盖）。
           # 不保留旧 signature：version/sha256 一旦变化旧签名即失效，最终统一由末尾签名步骤覆盖。
           python3 - <<'PY'
           import json, pathlib
@@ -44,14 +44,8 @@ jobs:
           before = json.loads(pathlib.Path("/tmp/version.before.json").read_text(encoding="utf-8-sig"))
           cur = json.loads(p.read_text(encoding="utf-8-sig"))
           changed = False
-          if before.get("sponsor_links") != cur.get("sponsor_links"):
-              if "sponsor_links" in before:
-                  cur["sponsor_links"] = before["sponsor_links"]
-              else:
-                  cur.pop("sponsor_links", None)
-              print("Preserved sponsor_links from pre-release version.json")
-              changed = True
-          for k in ("trial_ep", "trial_cert_sha256"):
+          cur.pop("sponsor_links", None)
+          for k in ("sponsor_afdian_url", "sponsor_wechat_qr", "sponsor_xianyu_qr", "trial_ep", "trial_cert_sha256"):
               val = before.get(k)
               if isinstance(val, str) and val and cur.get(k) != val:
                   cur[k] = val

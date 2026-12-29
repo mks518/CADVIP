@@ -143,11 +143,13 @@ def main():
         print("changed=false\nversion={}\nskipped=older-release".format(version))
         return
 
-    # 这四个字段归维护者所有，自动工作流永不覆盖。
+    # 这些字段归维护者所有，自动工作流永不覆盖。
     pan_url = existing.get("pan_url", "")
     pan_code = existing.get("pan_code", "")
     proxies = existing.get("download_proxies", DEFAULT_PROXIES)
-    sponsor_links = existing.get("sponsor_links", [])
+    sponsor_afdian_url = existing.get("sponsor_afdian_url", "")
+    sponsor_wechat_qr = existing.get("sponsor_wechat_qr", "")
+    sponsor_xianyu_qr = existing.get("sponsor_xianyu_qr", "")
     trial_ep = existing.get("trial_ep")
     trial_cert_sha256 = existing.get("trial_cert_sha256")
 
@@ -172,8 +174,11 @@ def main():
         "download_proxies": proxies,
         "pan_url": pan_url,
         "pan_code": pan_code,
-        "sponsor_links": sponsor_links,
+        "sponsor_afdian_url": sponsor_afdian_url,
+        "sponsor_wechat_qr": sponsor_wechat_qr,
+        "sponsor_xianyu_qr": sponsor_xianyu_qr,
     })
+    manifest.pop("sponsor_links", None)
     for trial_key, trial_val in (("trial_ep", trial_ep), ("trial_cert_sha256", trial_cert_sha256)):
         if isinstance(trial_val, str) and trial_val:
             manifest[trial_key] = trial_val
